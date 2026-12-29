@@ -1,0 +1,5 @@
+order,village,due,grams,capacity,maxStops
+O3,Purab,10:30,3500,5000,2
+O1,Purab,09:30,3000,5000,2
+O2,Purab,10:00,1500,5000,2
+O4,West,11:00,6500,5000,2
